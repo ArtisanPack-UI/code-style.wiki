@@ -1,3 +1,6 @@
+---
+title: Customizing ArtisanPack UI Code Standards
+---
 # Customizing ArtisanPack UI Code Standards
 
 This guide explains how to customize the ArtisanPack UI Code Standards to better fit your project's specific needs.
