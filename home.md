@@ -8,11 +8,11 @@ ArtisanPack UI Code Standards is a custom PHP code style standard based on PHPSt
 
 ## Table of Contents
 
-- [Installation](installation.md)
-- [Usage](usage.md)
-- [Custom Sniffs](sniffs.md)
-- [Customization](customization.md)
-- [Contributing](contributing.md)
+- [Installation](https://gitlab.com/jacob-martella-web-design/artisanpack-ui/artisanpack-ui-code-style/-/wikis/installation)
+- [Usage](https://gitlab.com/jacob-martella-web-design/artisanpack-ui/artisanpack-ui-code-style/-/wikis/usage)
+- [Custom Sniffs](https://gitlab.com/jacob-martella-web-design/artisanpack-ui/artisanpack-ui-code-style/-/wikis/sniffs)
+- [Customization](https://gitlab.com/jacob-martella-web-design/artisanpack-ui/artisanpack-ui-code-style/-/wikis/customization)
+- [Contributing](https://gitlab.com/jacob-martella-web-design/artisanpack-ui/artisanpack-ui-code-style/-/wikis/contributing)
 
 ## Quick Start
 
