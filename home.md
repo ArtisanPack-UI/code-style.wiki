@@ -1,6 +1,3 @@
----
-title: ArtisanPack UI Code Standards Documentation
----
 # ArtisanPack UI Code Standards Documentation
 
 Welcome to the documentation for the ArtisanPack UI Code Standards package. This documentation will help you understand how to use the package, configure it for your projects, and customize it to meet your specific needs.
