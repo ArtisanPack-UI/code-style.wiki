@@ -1,6 +1,3 @@
----
-title: Installation
----
 # Installation
 
 This guide will walk you through the process of installing the ArtisanPack UI Code Standards package in your PHP project.

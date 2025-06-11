@@ -1,6 +1,3 @@
----
-title: Customizing ArtisanPack UI Code Standards
----
 # Customizing ArtisanPack UI Code Standards
 
 This guide explains how to customize the ArtisanPack UI Code Standards to better fit your project's specific needs.
@@ -51,7 +48,7 @@ Here are some common properties you can customize for various sniffs:
     <properties>
         <!-- Number of spaces for indentation (if not using tabs) -->
         <property name="indent" value="4"/>
-        
+
         <!-- Whether to use tabs (true) or spaces (false) for indentation -->
         <property name="tabIndent" value="true"/>
     </properties>
@@ -60,12 +57,24 @@ Here are some common properties you can customize for various sniffs:
 
 ### LineLength
 
+> **Note:** The LineLength sniff has been disabled in the standard ruleset. The following customization options are no longer applicable unless you explicitly re-enable the sniff.
+
 ```xml
+<!-- This sniff is disabled by default -->
 <rule ref="ArtisanPackUI.Formatting.LineLength">
     <properties>
         <!-- Maximum line length -->
         <property name="lineLimit" value="120"/>
-        
+
+        <!-- Maximum line length for comments -->
+        <property name="commentLineLimit" value="120"/>
+
+        <!-- Number of spaces to replace a tab with when measuring line length -->
+        <property name="tabWidth" value="4"/>
+
+        <!-- Whether to ignore comment lines completely -->
+        <property name="ignoreComments" value="false"/>
+
         <!-- Whether to show warnings (true) or errors (false) for long lines -->
         <property name="warnOnly" value="true"/>
     </properties>
@@ -90,7 +99,7 @@ Here are some common properties you can customize for various sniffs:
     <properties>
         <!-- Number of spaces around operators -->
         <property name="operatorSpacing" value="1"/>
-        
+
         <!-- Whether to require spaces inside parentheses -->
         <property name="spaceInsideParentheses" value="true"/>
     </properties>

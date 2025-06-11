@@ -1,6 +1,3 @@
----
-title: Usage Guide
----
 # Usage Guide
 
 This guide will help you understand how to use the ArtisanPack UI Code Standards package in your PHP projects.
